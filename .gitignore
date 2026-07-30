@@ -1,0 +1,6 @@
+# Public showcase only — no application source
+*
+!.gitignore
+!README.md
+!docs/
+!docs/**
