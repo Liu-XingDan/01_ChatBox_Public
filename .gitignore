@@ -1,8 +1,7 @@
-# Public showcase only — no application source
+# Public showcase only
 *
 !.gitignore
 !README.md
 !docs/
 !docs/**
-!push-public.bat
-!推送到GitHub公有仓.bat
+!push-to-github.bat
