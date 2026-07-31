@@ -1,8 +1,8 @@
 # LXD-ChatBox · 项目展示（Public）
 
-> 作者：[lxd666](https://github.com/lxd666)  
+> 作者：[Liu-XingDan](https://github.com/Liu-XingDan)  
 > 本仓库**只含介绍**：README、截图、架构说明，**不含可运行源码**  
-> 完整源码在私有仓库，仅本人可下载
+> 完整源码见私有仓：[01_ChatBox_Private](https://github.com/Liu-XingDan/01_ChatBox_Private)（仅本人可下载）
 
 ---
 
